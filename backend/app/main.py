@@ -4,4 +4,4 @@ app = FastAPI(title="Livebl API")
 
 @app.get("/")
 def root():
-    return {"message": "Livebl API running"}
+    return {"message": "Livabl API running"}
